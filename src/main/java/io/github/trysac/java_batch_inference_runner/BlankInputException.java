@@ -1,12 +1,11 @@
 package io.github.trysac.java_batch_inference_runner;
 
-/** The input is empty or holds only whitespace. */
-public final class BlankInputException extends IllegalArgumentException {
-
+/** Thrown when an input line has a blank id or a blank input. */
+public class BlankInputException extends BatchException {
   private static final long serialVersionUID = 1L;
 
-  /** Creates the exception with the message {@code input is blank}. */
+  /** Creates the failure with the code {@code BLANK_INPUT}. */
   public BlankInputException() {
-    super("input is blank");
+    super("BLANK_INPUT", "Input is blank");
   }
 }

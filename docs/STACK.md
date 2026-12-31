@@ -5,6 +5,7 @@
 | Tool | Why |
 |---|---|
 | Java 21 (LTS) | `maven.compiler.release` 21; records, pattern matching and the single-file launcher for scripts. |
+| SQLite JDBC + Jackson | State of the rows and JSON; see [ADR 3](decisions/0003-sqlite-and-jackson.md). |
 | Maven | The standard Java build; every plugin pinned to an exact version in `pom.xml`. |
 | google-java-format (Spotless) | One canonical layout, no options to argue about; Spotless runs it from Maven. |
 | javac `-Xlint:all` + Error Prone | Compiler warnings and Error Prone's bug patterns, both as errors; doclint on the public API. |

@@ -1,7 +1,7 @@
 # java-batch-inference-runner
 
-> Runs a large JSON Lines file through a model and resumes where it stopped, without paying twice Maven artifact `io.github.trysac:java-batch-inference-runner`, Java package
-> `io.github.trysac.java_batch_inference_runner`, MIT licensed, Java >= 21, standard library only.
+> Runs a large JSON Lines file through a model and resumes where it stopped, without paying twice. Maven artifact `io.github.trysac:java-batch-inference-runner`, Java package
+> `io.github.trysac.java_batch_inference_runner`, MIT licensed, Java >= 21, with SQLite JDBC and Jackson.
 
 ## Docs
 
